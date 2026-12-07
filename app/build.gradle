@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.mawj.launcher'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.mawj.launcher'
+        minSdk 23
+        targetSdk 28
+        versionCode 2
+        versionName '1.1.0'
+    }
+}

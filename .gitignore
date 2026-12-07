@@ -1,0 +1,9 @@
+.gradle/
+**/build/
+.idea/
+local.properties
+*.jks
+*.keystore
+*.iml
+Thumbs.db
+Desktop.ini
